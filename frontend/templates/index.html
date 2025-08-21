@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liver Cancer Detection - Upload CSV</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><i class="fa-solid fa-heart-pulse"></i> LiverCare AI</div>
+        <nav>
+            <a href="/"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+            <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+            <a href="#feedback"><i class="fa-solid fa-comments"></i> Feedback</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1576765607924-1c30c3cc4c91" alt="Healthcare" class="hero-img">
+        <h1>Welcome to LiverCare AI</h1>
+        <p>💚 Your health is our mission. Early detection saves lives — together we can fight liver cancer!</p>
+    </section>
+
+    <section class="upload-section">
+        <h2><i class="fa-solid fa-file-arrow-up"></i> Upload Your Medical Data</h2>
+        <p>Upload your CSV file to check predictions for liver cancer detection.</p>
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".csv" required>
+            <input type="submit" value="Predict">
+        </form>
+    </section>
+
+    <section id="about">
+        <h2><i class="fa-solid fa-microscope"></i> About This Project</h2>
+        <p>This AI-powered tool uses advanced machine learning to assist in early detection of liver cancer.
+           It is designed to help doctors and patients make informed health decisions for a brighter, healthier future.</p>
+    </section>
+
+    <section id="contact">
+        <h2><i class="fa-solid fa-envelope"></i> Contact Us</h2>
+        <p>Email: <a href="mailto:support@livercareai.com">support@livercareai.com</a></p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <section id="feedback">
+        <h2><i class="fa-solid fa-star"></i> Feedback</h2>
+        <p>We value your thoughts. Let us know how we can improve!</p>
+        <textarea placeholder="Write your feedback here..."></textarea>
+        <br>
+        <button><i class="fa-solid fa-paper-plane"></i> Submit Feedback</button>
+    </section>
+
+    <footer>
+        <p>© 2025 LiverCare AI | Early detection, brighter future.</p>
+    </footer>
+</body>
+</html>
